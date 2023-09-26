@@ -1,0 +1,6 @@
+Welcome to the objetos-inteligentes wiki!
+
+Nosso trabalho tem como base o projeto desenvolvido na forma de TCC pelo graduando em Engenharia de Controle e Automação, Raphael Iannini Dutra dos Santos. Seu objetivo era o de desenvolver um sistema residencial de baixo custo para monitorar possíveis focos de incêndios e vazamentos de gás via aplicativo.
+		A detecção de gases tóxicos e inflamáveis é importante em diversos cenários. A exposição a esses gases pode representar riscos para a saúde humana e para o meio ambiente. A ocorrência de incêndios é algo comum, não só no Brasil, e abrange de estabelecimentos a residências. Segundo Sprinkler (2019-inserir referencia), em 2019 no Brasil foram contabilizadas 866 ocorrências de incêndios estruturais. No ano seguinte, esse dado é mais preocupante. Segundo JRS (2021-inserir referencia), foram contabilizadas 1244 ocorrências, um aumento de 43,7% em relação ao ano anterior. Diante desses cenários, torna-se relevante a criação e implementação de sistemas de detecção eficazes e acessíveis.
+		Desta forma, o presente artigo aborda o desenvolvimento de um protótipo de detector a gás com base em IoT, também conhecido como Internet das Coisas, usando uma API com o auxílio de um sensor de gás para fazer o monitoramento e a detecção de vazamentos de gás, a fim de evitar possíveis princípios de incêndio.
+
